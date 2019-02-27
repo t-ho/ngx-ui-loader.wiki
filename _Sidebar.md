@@ -1,3 +1,4 @@
+#### [Ngx-ui-loader Wiki](https://github.com/t-ho/ngx-ui-loader/wiki)
 1. [Demo](https://github.com/t-ho/ngx-ui-loader/wiki/Demo)
 2. [Getting Started](https://github.com/t-ho/ngx-ui-loader/wiki/Getting-started)  
   2.1 [Install](https://github.com/t-ho/ngx-ui-loader/wiki/Getting-started#21-install)  
