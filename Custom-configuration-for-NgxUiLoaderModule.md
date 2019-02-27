@@ -69,7 +69,7 @@ export class AppModule { }
 | `textColor`          | *string*  | optional | `#FFFFFF`          | Loading text color                                                                              |
 | `textPosition`       | *string*  | optional | `center-center`    | Loading text position. All available positions can be accessed via `POSITION`                   |
 |                      |           |          |                    |                                                                                                 |
-| `blur`               | *number*  | optional | `5`                | Blur the page content while showing foreground loader. Only applied when using [ngxUiLoaderBlurred](#ngxuiloaderblurred_directive) directive.                     |
+| `blur`               | *number*  | optional | `5`                | Blur the page content while showing foreground loader. Only applied when using [ngxUiLoaderBlurred](https://github.com/t-ho/ngx-ui-loader/wiki/NgxUiLoaderBlurred-directive) directive.                     |
 | `gap`                | *number*  | optional | `24`               | The gap between logo, foreground spinner and text when their positions are `center-center`      |
 | `masterLoaderId`     | *string*  | optional | `master`           | The default value for master's loaderId                                                           |
 | `overlayBorderRadius`| *string*  | optional | `0`                | Overlay border radius                                                                           |
