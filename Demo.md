@@ -1,3 +1,4 @@
+## 1. Demo
 Live demo [here](https://ngx-ui-loader.stackblitz.io).
 
 Multiple loaders demo [here](https://ngx-ui-loader.stackblitz.io/multiloader).
