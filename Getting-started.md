@@ -1,3 +1,5 @@
+## 2. Getting started
+
 <a name="install"></a>
 
 ### 2.1 Install
