@@ -55,7 +55,6 @@ export class AppModule { }
 
 ```
 
-
 <a name="include_ngxuiloadercomponent"></a>
 
 ### 2.3 Include `ngx-ui-loader` component
@@ -66,7 +65,7 @@ After importing the `NgxUiLoaderModule`, use `ngx-ui-loader` component in your r
 <ngx-ui-loader></ngx-ui-loader>
 ```
 
-See [Attributes of NgxUiLoaderComponent](#attributes_of_ngxuiloadercomponent) for more details about attributes.
+See [Attributes of NgxUiLoaderComponent](https://github.com/t-ho/ngx-ui-loader/wiki/Attributes-of-NgxUiLoaderComponent) for more details about attributes.
 
 <a name="multiple_loaders"></a>
 
@@ -141,4 +140,4 @@ export class AppComponent implements OnInit {
 
 ```
 
-See [API - NgxUiLoaderService](#api_ngxuiloaderservice) for more details.
+See [API - NgxUiLoaderService](https://github.com/t-ho/ngx-ui-loader/wiki/API---NgxUiLoaderService) for more details.
