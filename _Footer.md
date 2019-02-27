@@ -1,0 +1,1 @@
+### If you like `ngx-ui-loader`, please give it a :star:
