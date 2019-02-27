@@ -18,14 +18,14 @@ Available spinners:
 [![ngx-ui-loader-spinners](https://j.gifs.com/G5VxP7.gif)](https://ngx-ui-loader.stackblitz.io/spinners)
 
 ### Features
-* Support multiple loaders (>= ngx-ui-loader@7.1.0). See [Multiple loaders](#multiple_loaders) for more details and [demo here](https://ngx-ui-loader.stackblitz.io/multiloader)
+* Support multiple loaders (>= ngx-ui-loader@7.1.0). See [Multiple loaders](https://github.com/t-ho/ngx-ui-loader/wiki/Getting-started#24-multiple-loaders) for more details and [demo here](https://ngx-ui-loader.stackblitz.io/multiloader)
 * Show foreground loader with progress bar
-* The page content can be blurred/frosted while showing foreground loader. See [NgxUiLoaderBlurred](#ngxuiloaderblurred_directive) directive for more details
+* The page content can be blurred/frosted while showing foreground loader. See [NgxUiLoaderBlurred](https://github.com/t-ho/ngx-ui-loader/wiki/NgxUiLoaderBlurred-directive) directive for more details
 * Show background loader with different id for different tasks
 * Be able to add logo, loading text
 * Be able to change position of spinners, logo and loading text. NOTE: When they are all set to `center-center`, the gap between them are adjusted via `gap` properties. Other position types are ignored. E.g. If the position of foreground spinner and logo are set to `bottom-center`, they will overlap each other.
 * Be able to change color and size of logo, spinners and progress bar
 * Be able to change the direction of progress bar
-* Automatically show loader for router events. See [NgxUiLoaderRouterModule](#router_events) for more details
-* Automatically show loader for http requests. See [NgxUiLoaderHttpModule](#http_requests) for more details
+* Automatically show loader for router events. See [NgxUiLoaderRouterModule](https://github.com/t-ho/ngx-ui-loader/wiki/Automatically-show-loader-for-router-events) for more details
+* Automatically show loader for http requests. See [NgxUiLoaderHttpModule](https://github.com/t-ho/ngx-ui-loader/wiki/Automatically-show-loader-for-Http-requests) for more details
 
