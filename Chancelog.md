@@ -1,4 +1,4 @@
-## 9. Changelog
+## 9. Chancelog
 # v7.2.1
 * BugFix: The `core` folder is missing due to [npm-cli@6.8.0 bug](https://npm.community/t/npm-v6-8-0-pack-publish-not-bundling-folders-named-core/5727) - [#19](https://github.com/t-ho/ngx-ui-loader/issues/19)
 
