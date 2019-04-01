@@ -67,6 +67,8 @@ After importing the `NgxUiLoaderModule`, use `ngx-ui-loader` component in your r
 
 See [Attributes of NgxUiLoaderComponent](https://github.com/t-ho/ngx-ui-loader/wiki/Attributes-of-NgxUiLoaderComponent) for more details about attributes.
 
+See minimal setup [here](https://stackblitz.com/edit/ngx-ui-loader-minimal-setup) on Stackblitz.
+
 <a name="multiple_loaders"></a>
 
 ### 2.4 Multiple loaders
