@@ -23,6 +23,7 @@ $ yarn add ngx-ui-loader
 ```shell
 $ npm install --save ngx-ui-loader@1.2.5
 ```
+*The documentation for **v1.2.x** is available [here](https://github.com/t-ho/ngx-ui-loader/blob/v1.x.x/README.md)*
 
 <a name="import_ngxuiloadermodule"></a>
 
@@ -97,8 +98,8 @@ After importing the `NgxUiLoaderModule`, use `ngx-ui-loader` component in your t
 See simple setup for multiple loaders [here](https://stackblitz.com/edit/ngx-ui-loader-multiloader-simple-setup) on Stackblitz.
 
 #### Note:
-* The application can have only one **master** loader and many **non-master** loader.
-* The **master** loader will block the entire viewport.
+* The application can have only one **master** loader and many **non-master** loaders.
+* The **master** loader will block the entire viewport. 
 
 
 <a name="use_ngxuiloaderservice_service"></a>
