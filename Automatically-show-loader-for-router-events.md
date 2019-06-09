@@ -39,5 +39,7 @@ export class AppModule { }
 
 |   Parameter      |  Type     | Required |     Default        |                                       Description                                                                                 |
 | ---------------- | --------- | -------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
+| `exclude`        | *string[]*| optional | `null`             | The loader is not showed when navigating to paths that start with these strings. Upper/lower case differences will be ignored.|
+| `excludeRegexp`  | *string[]*| optional | `null`             | An array of regexp strings. The loader is not showed when navigating to paths that match these regexps. Upper/lower case differences will be ignored.|
 | `loaderId`       | *string*  | optional | `master`           | Specify the loader id which will showed when navigating between app routes. By default, `loaderId = DefaultConfig.masterLoaderId` |
 | `showForeground` | *boolean* | optional | `true`             | If `true`, foreground loader is showed. Otherwise, background loader is showed.                                                   |

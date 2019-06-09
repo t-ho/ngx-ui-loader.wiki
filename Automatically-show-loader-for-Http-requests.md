@@ -55,6 +55,9 @@ NgxUiLoaderHttpModule.forRoot({ exclude: ['https://external-domain.com/api/auth'
 
 |   Parameter      |  Type     | Required |     Default        |                                                       Description                                                        |
 | ---------------- | --------- | -------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| `delay`              | *number*  | optional | `0`                | Set delay for a loader. E.g. If `delay` = 100, it will not show the loader in the first 100 miliseconds |
+| `maxTime`            | *number*  | optional | `-1`               | The maximum time a loader can be showed. It will be ignored if it <= `minTime`                  |
+| `minTime`            | *number*  | optional | `500`              | The time a loader must be showed at least before it can be stopped. It must be >= 300 millisecond.|
 | `exclude`        | *string[]*| optional | `null`             | The loader is not showed when making request to the API urls that start with these strings. Upper/lower case differences will be ignored.|
 | `excludeRegexp`  | *string[]*| optional | `null`             | An array of regexp strings. The loader is not showed when making request to the API urls that match these regexps. Upper/lower case differences will be ignored.|
 | `loaderId`       | *string*  | optional | `master`           | Specify the loader id which will showed when making http requests. By default, `loaderId = DefaultConfig.masterLoaderId` |

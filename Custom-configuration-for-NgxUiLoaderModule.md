@@ -71,8 +71,10 @@ export class AppModule { }
 | `textPosition`       | *string*  | optional | `center-center`    | Loading text position. All available positions can be accessed via `POSITION`                   |
 |                      |           |          |                    |                                                                                                 |
 | `blur`               | *number*  | optional | `5`                | Blur the page content while showing foreground loader. Only applied when using [ngxUiLoaderBlurred](https://github.com/t-ho/ngx-ui-loader/wiki/NgxUiLoaderBlurred-directive) directive.                     |
+| `delay`              | *number*  | optional | `0`                | Set delay for a loader. E.g. If `delay` = 100, it will not show the loader in the first 100 miliseconds |
 | `gap`                | *number*  | optional | `24`               | The gap between logo, foreground spinner and text when their positions are `center-center`      |
 | `masterLoaderId`     | *string*  | optional | `master`           | The default value for master's loaderId                                                           |
+| `maxTime`            | *number*  | optional | `-1`               | The maximum time a loader can be showed. It will be ignored if it <= `minTime`                  |
+| `minTime`            | *number*  | optional | `500`              | The time a loader must be showed at least before it can be stopped. It must be >= 300 millisecond.|
 | `overlayBorderRadius`| *string*  | optional | `0`                | Overlay border radius                                                                           |
 | `overlayColor`       | *string*  | optional | `rgba(40,40,40,.8)`| Overlay background color                                                                        |
-| `threshold`          | *number*  | optional | `500`              | The time a loader must be showed at least before it can be stopped. It must be >= 1 millisecond.|
