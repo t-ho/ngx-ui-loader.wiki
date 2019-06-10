@@ -18,6 +18,13 @@ $ npm install --save ngx-ui-loader
 $ yarn add ngx-ui-loader
 ```
 
+##### * For Angular 6 and 7, please use ngx-ui-loader version 7.2.x
+
+```shell
+$ npm install --save ngx-ui-loader@7.2.2
+```
+*The documentation for **v7.2.x** is available [here](https://github.com/t-ho/ngx-ui-loader/blob/v7.x.x/README.md)*
+
 ##### * For Angular 4 and 5, please use ngx-ui-loader version 1.2.x
 
 ```shell
