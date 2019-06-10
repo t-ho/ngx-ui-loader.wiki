@@ -1,7 +1,7 @@
 ## 9. Changelog
 # v8.0.0
 * Update to Angular 8
-* Be able to exclude specific paths from NgxUiLoaderHttpModule
+* Be able to exclude specific paths from NgxUiLoaderRouter
 * Be able to set maxTime, minTime and delay for loader via `forRoot()` method or show calls.
 * Breaking changes: Remove `getStatus()` method
 * Breaking changes: Change `threshold` => `minTime`
