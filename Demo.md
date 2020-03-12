@@ -1,7 +1,5 @@
 ## 1. Demo & Examples
-Live demo [here](https://ngx-ui-loader.stackblitz.io).
-
-Multiple loaders demo [here](https://ngx-ui-loader.stackblitz.io/multiloader).
+Live demo [here](https://tdev.app/ngx-ui-loader/demo).
 
 Minimal setup [here](https://stackblitz.com/edit/ngx-ui-loader-minimal-setup) on Stackblitz.
 
