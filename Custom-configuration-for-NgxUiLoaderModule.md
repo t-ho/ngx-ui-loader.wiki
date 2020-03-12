@@ -71,6 +71,7 @@ export class AppModule { }
 | `textPosition`       | *string*  | optional | `center-center`    | Loading text position. All available positions can be accessed via `POSITION`                   |
 |                      |           |          |                    |                                                                                                 |
 | `blur`               | *number*  | optional | `5`                | Blur the page content while showing foreground loader. Only applied when using [ngxUiLoaderBlurred](https://github.com/t-ho/ngx-ui-loader/wiki/NgxUiLoaderBlurred-directive) directive.                     |
+| `fastFadeOut`         | _boolean_ | optional | `false`               | Faster fade out |
 | `delay`              | *number*  | optional | `0`                | Set delay for a loader. E.g. If `delay` = 100, it will not show the loader in the first 100 miliseconds |
 | `gap`                | *number*  | optional | `24`               | The gap between logo, foreground spinner and text when their positions are `center-center`      |
 | `masterLoaderId`     | *string*  | optional | `master`           | The default value for master's loaderId                                                           |
