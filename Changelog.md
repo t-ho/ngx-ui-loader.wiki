@@ -1,4 +1,9 @@
 ## 9. Changelog
+
+# v9.0.0 - v9.0.1
+* Upgrade to Angular 9
+* Shorter fade out duration
+
 # v8.0.0
 * Update to Angular 8
 * Be able to exclude specific paths from NgxUiLoaderRouter
