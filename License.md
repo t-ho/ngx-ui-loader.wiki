@@ -1,4 +1,4 @@
-## 11. License
+## 12. License
 
 MIT &copy; [t-ho](mailto:toan.hmt@protonmail.com)
 
