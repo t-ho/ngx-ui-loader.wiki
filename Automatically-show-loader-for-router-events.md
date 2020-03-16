@@ -1,8 +1,8 @@
-## 7. Automatically show loader for router events
+## 8. Automatically show loader for router events
 
 <a name="router_events_usage"></a>
 
-### 7.1 Usage
+### 8.1 Usage
 
 If you want the loader to start automatically for navigating between your app routes, in your root `AppModule`, do as follow:
 
@@ -35,7 +35,7 @@ export class AppModule { }
 
 <a name="router_events_parameters"></a>
 
-### 7.2 Parameters of `forRoot()` method
+### 8.2 Parameters of `forRoot()` method
 
 |   Parameter      |  Type     | Required |     Default        |                                       Description                                                                                 |
 | ---------------- | --------- | -------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------- |
