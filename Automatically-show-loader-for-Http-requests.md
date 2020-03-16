@@ -1,8 +1,8 @@
-## 8. Automatically show loader for Http requests
+## 9. Automatically show loader for Http requests
 
 <a name="http_requests_usage"></a>
 
-### 8.1 Usage
+### 9.1 Usage
 
 If you want the loader to start automatically for http requests, in your root `AppModule`, do as follow:
 
@@ -50,7 +50,7 @@ NgxUiLoaderHttpModule.forRoot({ exclude: ['https://external-domain.com/api/auth'
 
 <a name="http_requests_parameters"></a>
 
-### 8.2 Parameters of `forRoot()` method
+### 9.2 Parameters of `forRoot()` method
 
 
 |   Parameter      |  Type     | Required |     Default        |                                                       Description                                                        |
