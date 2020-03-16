@@ -1,8 +1,8 @@
-## 6. Custom configuration for NgxUiLoaderModule
+## 7. Custom configuration for NgxUiLoaderModule
 
 <a name="custom_configuration_for_ngxuiloadermodule_usage"></a>
 
-### 6.1 Usage
+### 7.1 Usage
 
 You can override the default configuration via `forRoot()` method.
 
@@ -42,7 +42,7 @@ export class AppModule { }
 
 <a name="custom_configuration_for_ngxuiloadermodule_parameters"></a>
 
-### 6.2 Parameters of `forRoot()` method
+### 7.2 Parameters of `forRoot()` method
 
 |   Parameter          |  Type     | Required |     Default        |                                       Description                                               |
 | -------------------- | --------- | -------- | ------------------ | ----------------------------------------------------------------------------------------------- |
