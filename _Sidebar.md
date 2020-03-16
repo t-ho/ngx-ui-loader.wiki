@@ -11,7 +11,7 @@
 5. [NgxUiLoaderBlurred directive](https://github.com/t-ho/ngx-ui-loader/wiki/NgxUiLoaderBlurred-directive)  
   5.1 [Usage](https://github.com/t-ho/ngx-ui-loader/wiki/NgxUiLoaderBlurred-directive#51-usage)  
   5.2 [Attributes](https://github.com/t-ho/ngx-ui-loader/wiki/NgxUiLoaderBlurred-directive#52-attributes)
-6. [Custom Template](https://github.com/t-ho/ngx-ui-loader/wiki/Custom-Template#61-usage)  
+6. [Custom Template](https://github.com/t-ho/ngx-ui-loader/wiki/Custom-Template)  
   6.1 [Usage](https://github.com/t-ho/ngx-ui-loader/wiki/Custom-Template#61-usage)   
 7. [Custom configuration for NgxUiLoaderModule](https://github.com/t-ho/ngx-ui-loader/wiki/Custom-configuration-for-NgxUiLoaderModule)  
   7.1 [Usage](https://github.com/t-ho/ngx-ui-loader/wiki/Custom-configuration-for-NgxUiLoaderModule#71-usage)  
