@@ -1,5 +1,9 @@
 ## 10. Changelog
 
+# v9.1.0
+* Support custom template
+* Remove unnecessary input validations
+
 # v9.0.0 - v9.0.1
 * Upgrade to Angular 9
 * Shorter fade out duration
@@ -23,7 +27,7 @@
 
 # v7.1.2
 * Reduce the package's size
-* Remove internal events that are only used in demo app
+* Remove internal events that are only used in the demo app
 
 # v7.1.1
 * Republish the package - Cannot find the ngx-ui-loader on NPM
@@ -43,7 +47,7 @@
 * Increase the version to follow Angular version
 
 # v1.2.5
-* Be able to hide progress bar
+* Be able to hide the progress bar
 
 # v1.2.0
 * Add NgxUiLoaderBlurred directive for blurring the page content while the foreground loading is showed. See [NgxUiLoaderBlurred](#ngxuiloaderblurred_directive)
@@ -52,11 +56,11 @@
 * `SPINNER_TYPES` is deprecated. Use `SPINNER` instead
 
 # v1.1.8
-* Http interceptor - Can configure to not show loader for some API urls
+* Http interceptor - Can configure to not show loader for some API URLs
 * Npm packages - version bump
 
 # v1.1.5
-* Be able to show loader automatically for http requests - Http interceptor
+* Be able to show loader automatically for HTTP requests - Http interceptor
 
 # v1.1.2
 * Add more spinner types (total 22 spinners)
@@ -77,14 +81,14 @@
 
 # v1.0.1
 * BugFix: Position of background spinner is not fixed when scrolling
-* BugFix: Unsafe Base64 logo url
-* BugFix: Logo, foreground spinner and loading text are centered correctly and can set the gap between them via gap input
+* BugFix: Unsafe Base64 logo URL
+* BugFix: Logo, foreground spinner and loading text is centred correctly and can set the gap between them via gap input
 
 # v1.0.0
-* Show foreground loader with progress bar
+* Show foreground loader with a progress bar
 * Show background loader with different id for different tasks
 * There are 12 spinner types available
 * Be able to add logo, loading text
-* Be able to change position of spinners, logo and loading text
-* Be able to change color and size of spinners and progress bar
-* Be able to change the direction of progress bar
+* Be able to change the position of spinners, logo and loading text
+* Be able to change the colour and size of spinners and progress bar
+* Be able to change the direction of the progress bar
