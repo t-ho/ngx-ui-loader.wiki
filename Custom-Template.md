@@ -22,3 +22,5 @@ You can add your own template for foreground spinner (`fgsTemplate`) and backgro
 ```
 
 See custom template example [here](https://stackblitz.com/edit/ngx-ui-loader-custom-template) on Stackblitz.
+
+See [here](https://github.com/danielcardoso/load-awesome) for more spinners from Daniel Cardoso.
