@@ -76,6 +76,6 @@ export class AppModule { }
 | `gap`                | *number*  | optional | `24`               | The gap between logo, foreground spinner and text when their positions are `center-center`      |
 | `masterLoaderId`     | *string*  | optional | `master`           | The default value for master's loaderId                                                           |
 | `maxTime`            | *number*  | optional | `-1`               | The maximum time a loader can be showed. It will be ignored if it <= `minTime`                  |
-| `minTime`            | *number*  | optional | `500`              | The time a loader must be showed at least before it can be stopped. It must be >= 300 millisecond.|
+| `minTime`            | *number*  | optional | `300`              | The time a loader must be showed at least before it can be stopped. It must be >= 0 millisecond.|
 | `overlayBorderRadius`| *string*  | optional | `0`                | Overlay border radius                                                                           |
 | `overlayColor`       | *string*  | optional | `rgba(40,40,40,.8)`| Overlay background color                                                                        |
