@@ -1,5 +1,8 @@
 ## 10. Changelog
 
+# v10.0.0
+* Upgrade to Angular 10
+
 # v9.1.0
 * Support custom template
 * Remove unnecessary input validations
